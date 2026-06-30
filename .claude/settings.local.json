@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start:*)",
+      "Bash(python -c \"import base64; data=base64.b64encode\\(open\\(''22992.png'',''rb''\\).read\\(\\)\\).decode\\(\\); open\\(''logo_b64.txt'',''w''\\).write\\(data\\)\")",
+      "Bash(dir \"C:\\\\Users\\\\cnw86\\\\escanernegociosinternacional\")",
+      "Bash(python -c \"import base64; data=base64.b64encode\\(open\\(''22992.png'',''rb''\\).read\\(\\)\\).decode\\(\\); open\\(''logo_b64.txt'',''w''\\).write\\(data\\); print\\(''OK'', len\\(data\\), ''chars''\\)\")",
+      "Bash(python -c \"print\\(open\\(''logo_b64.txt''\\).read\\(\\)[:80]\\)\")",
+      "Bash(python -c \":*)",
+      "Bash(python -c \"import sys; sys.stdout.buffer.write\\(sys.stdin.buffer.read\\(\\)\\)\")",
+      "Bash(py -3 -c \":*)"
+    ]
+  }
+}
